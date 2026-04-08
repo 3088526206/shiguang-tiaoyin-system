@@ -5,12 +5,14 @@
 ## ✨ 功能特性
 
 ### 顾客端
+
 - 📱 浏览酒品列表
 - 🛒 购物车管理
 - 📝 提交订单（支持堂食/带走）
 - 🔄 实时订单状态更新
 
 ### 管理后台
+
 - 👤 管理员登录
 - 📋 订单管理（查看、更新状态、完成、删除）
 - 🍷 酒品管理（增删改查、分类管理、图片上传）
@@ -19,6 +21,7 @@
 - 📊 实时订单展示
 
 ### 叫号展示
+
 - 🔔 制作中订单展示
 - ✅ 已完成订单展示
 - 🔄 实时状态更新
@@ -27,6 +30,7 @@
 ## 🛠️ 技术栈
 
 ### 前端
+
 - **框架**: Vue 3 (Composition API)
 - **构建工具**: Vite
 - **路由**: Vue Router 4
@@ -34,6 +38,7 @@
 - **实时通信**: Socket.IO Client
 
 ### 后端
+
 - **运行时**: Node.js
 - **Web框架**: Express.js
 - **数据库**: MySQL
@@ -113,7 +118,7 @@ GRANT ALL PRIVILEGES ON beer.* TO 'beer'@'localhost';
 FLUSH PRIVILEGES;
 ```
 
-2. 数据库连接信息（在 `backend/.env` 中配置）：
+1. 数据库连接信息（在 `backend/.env` 中配置）：
 
 ```env
 DB_HOST=localhost
@@ -127,12 +132,14 @@ PORT=3002
 ### 安装依赖
 
 #### 后端依赖
+
 ```bash
 cd backend
 npm install
 ```
 
 #### 前端依赖
+
 ```bash
 cd ..  # 回到项目根目录
 npm install
@@ -152,17 +159,21 @@ node init-db.js
 #### 方式一：分别启动
 
 **启动后端服务**（终端 1）：
+
 ```bash
 cd backend
 node app.js
 ```
-后端服务将运行在 http://localhost:3002
+
+后端服务将运行在 <http://localhost:3002>
 
 **启动前端开发服务器**（终端 2）：
+
 ```bash
 npm run dev
 ```
-前端服务将运行在 http://localhost:3001
+
+前端服务将运行在 <http://localhost:3001>
 
 #### 方式二：使用 npm scripts
 
@@ -185,12 +196,12 @@ npm run dev
 
 ## 🌐 访问地址
 
-| 页面 | 地址 | 说明 |
-|------|------|------|
-| 顾客端 | http://localhost:3001/customer | 点餐页面 |
-| 叫号展示 | http://localhost:3001/call-display | 订单叫号展示 |
-| 管理后台 | http://localhost:3001/admin | 管理后台（需登录） |
-| 登录页 | http://localhost:3001/login | 管理员登录 |
+| 页面   | 地址                                   | 说明        |
+| ---- | ------------------------------------ | --------- |
+| 顾客端  | <http://localhost:3001/customer>     | 点餐页面      |
+| 叫号展示 | <http://localhost:3001/call-display> | 订单叫号展示    |
+| 管理后台 | <http://localhost:3001/admin>        | 管理后台（需登录） |
+| 登录页  | <http://localhost:3001/login>        | 管理员登录     |
 
 ## 📊 数据库表结构
 
@@ -200,24 +211,27 @@ npm run dev
 2. **categories** - 分类表
 3. **products** - 酒品表
 4. **orders** - 订单表
-5. **order_items** - 订单项表
-6. **daily_sequence** - 每日序号表
+5. **order\_items** - 订单项表
+6. **daily\_sequence** - 每日序号表
 7. **tables** - 餐桌表（可选）
 
 ## 🎨 特色功能
 
 ### 实时通信
+
 - 使用 WebSocket 实现订单状态实时更新
 - 新订单即时推送到管理后台和叫号展示
 - 已完成订单高亮闪烁提醒
 
 ### 友好的用户界面
+
 - 现代化的渐变配色设计
 - 响应式布局，支持多种屏幕尺寸
 - 清晰的空状态提示和加载状态
 - 圆润的卡片设计，视觉柔和
 
 ### 便捷的管理功能
+
 - 酒品图片上传和预览
 - 订单状态快速切换
 - 批量操作支持
@@ -270,14 +284,17 @@ PORT=3002  # 修改为需要的端口
 ## 🐛 常见问题
 
 ### 端口被占用
+
 如果 3001 或 3002 端口被占用，可以修改配置文件中的端口号。
 
 ### 数据库连接失败
+
 - 确认 MySQL 服务已启动
 - 检查数据库连接信息是否正确
 - 确认数据库用户权限足够
 
 ### 图片上传失败
+
 - 确认 `backend/uploads/` 目录存在且有写权限
 - 检查上传文件大小限制
 
@@ -289,6 +306,6 @@ MIT License
 
 欢迎提交 Issue 和 Pull Request！
 
----
+***
 
 **拾光调饮** - 让每一杯都充满时光的味道 🍹
